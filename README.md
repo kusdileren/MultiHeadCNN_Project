@@ -61,7 +61,7 @@ flowchart LR
 | Model File | Task | Architecture | Epochs | Best Validation Acc | Untouched Test Acc |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `models/rakam_model.bin` | MNIST Digits (`0–9`) | `16 → 32`, Dense `128` | 12 | `98.67%` (Ep 11) | **`98.91%`** |
-| `models/harf_model.bin` | EMNIST Letters (`A–Z`) | `16 → 32`, Dense `128` | 15 | `91.67%` (Ep 11) | **`91.32%`** |
+| `models/harf_model.bin` | EMNIST Letters (`A–Z`) | `16 → 32`, Dense `128` | 15 | `93.26%` (Ep 15) | **`93.00%`** |
 
 ---
 
@@ -79,7 +79,7 @@ MultiHeadCNN_Project/
 │   ├── Process.cpp          # Area-averaging 28×28 canvas normalization
 │   └── pch.h                # Common standard & Windows headers
 ├── models/
-│   ├── harf_model.bin       # Pretrained EMNIST Letters model (91.32% test accuracy)
+│   ├── harf_model.bin       # Pretrained EMNIST Letters model (93.00% test accuracy)
 │   └── rakam_model.bin      # Pretrained MNIST Digits model (98.91% test accuracy)
 ├── data_set/
 │   └── README.md            # Instructions for placing local IDX dataset files

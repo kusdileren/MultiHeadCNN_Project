@@ -61,7 +61,7 @@ flowchart LR
 | Model Dosyası | Görev | Mimari | Epoch | En İyi Validasyon | Test Doğruluğu |
 | :--- | :--- | :--- | :---: | :---: | :---: |
 | `models/rakam_model.bin` | MNIST Rakam (`0–9`) | `16 → 32`, Dense `128` | 12 | `%98.67` (Ep 11) | **`%98.91`** |
-| `models/harf_model.bin` | EMNIST Harf (`A–Z`) | `16 → 32`, Dense `128` | 15 | `%91.67` (Ep 11) | **`%91.32`** |
+| `models/harf_model.bin` | EMNIST Harf (`A–Z`) | `16 → 32`, Dense `128` | 15 | `%93.26` (Ep 15) | **`%93.00`** |
 
 ---
 
@@ -79,7 +79,7 @@ MultiHeadCNN_Project/
 │   ├── Process.cpp          # Alan ortalamalı 28×28 tuval normalizasyonu
 │   └── pch.h                # Ortak standart ve Windows başlık dosyaları
 ├── models/
-│   ├── harf_model.bin       # Eğitilmiş EMNIST Harf modeli (%91.32 test doğruluğu)
+│   ├── harf_model.bin       # Eğitilmiş EMNIST Harf modeli (%93.00 test doğruluğu)
 │   └── rakam_model.bin      # Eğitilmiş MNIST Rakam modeli (%98.91 test doğruluğu)
 ├── data_set/
 │   └── README.md            # Yerel IDX veri seti dosyalarının kurulum açıklaması
