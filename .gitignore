@@ -1,0 +1,35 @@
+# Build outputs and temporary files
+build/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.idb
+*.tlog
+*.log
+
+# Visual Studio / IDE artifacts
+.vs/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.vcxproj.user
+
+# Large MNIST / EMNIST IDX binary datasets (~170 MB - download separately)
+data_set/*
+!data_set/README.md
+
+# Keep only the two default pretrained models; ignore extra local checkpoints
+models/*.bin
+!models/harf_model.bin
+!models/rakam_model.bin
+
+# OS clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
